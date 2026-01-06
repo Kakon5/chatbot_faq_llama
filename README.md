@@ -30,7 +30,7 @@ A conversational AI chatbot powered by LLaMA that answers frequently asked quest
 1. Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Kakon5/chatbot_faq_llama.git
 cd chatbot_faq_llama
 ```
 
